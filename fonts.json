@@ -1,0 +1,53 @@
+{
+  "repo_name": "PingFang 全量",
+  "repo_author": "Cud116",
+  "repo_icon": "https://github.com/Cud116.png",
+  "fonts": [
+    {
+      "name": "PingFang SC Regular",
+      "url": "https://github.com/Cud116/pingfang-full/raw/refs/heads/main/fonts/pingfang-sc-regular.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "PingFang SC Medium",
+      "url": "https://github.com/Cud116/pingfang-full/raw/refs/heads/main/fonts/pingfang-sc-medium.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "PingFang SC Semibold",
+      "url": "https://github.com/Cud116/pingfang-full/raw/refs/heads/main/fonts/pingfang-sc-semibold.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "PingFang TC Regular",
+      "url": "https://github.com/Cud116/pingfang-full/raw/refs/heads/main/fonts/pingfang-tc-regular.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "PingFang TC Medium",
+      "url": "https://github.com/Cud116/pingfang-full/raw/refs/heads/main/fonts/pingfang-tc-medium.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "PingFang TC Semibold",
+      "url": "https://github.com/Cud116/pingfang-full/raw/refs/heads/main/fonts/pingfang-tc-semibold.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "PingFang HK Regular",
+      "url": "https://github.com/Cud116/pingfang-full/raw/refs/heads/main/fonts/pingfang-hk-regular.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "PingFang HK Medium",
+      "url": "https://github.com/Cud116/pingfang-full/raw/refs/heads/main/fonts/pingfang-hk-medium.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "PingFang HK Semibold",
+      "url": "https://github.com/Cud116/pingfang-full/raw/refs/heads/main/fonts/pingfang-hk-semibold.ttf",
+      "format": "truetype"
+    }
+  ],
+  "emojis": []
+}
